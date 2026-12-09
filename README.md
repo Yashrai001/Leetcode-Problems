@@ -48,4 +48,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Yashrai001/Leetcode-Problems/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
+| [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/Yashrai001/Leetcode-Problems/tree/master/3065-minimum-operations-to-exceed-threshold-value-i) |
 <!---LeetCode Topics End-->
