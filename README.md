@@ -48,5 +48,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Yashrai001/Leetcode-Problems/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/Yashrai001/Leetcode-Problems/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/Yashrai001/Leetcode-Problems/tree/master/3065-minimum-operations-to-exceed-threshold-value-i) |
+## Greedy
+|  |
+| ------- |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/Yashrai001/Leetcode-Problems/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
+## Sorting
+|  |
+| ------- |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/Yashrai001/Leetcode-Problems/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
+## Counting Sort
+|  |
+| ------- |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/Yashrai001/Leetcode-Problems/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 <!---LeetCode Topics End-->
