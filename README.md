@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0101-symmetric-tree](https://github.com/Yashrai001/Leetcode-Problems/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Yashrai001/Leetcode-Problems/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0222-count-complete-tree-nodes](https://github.com/Yashrai001/Leetcode-Problems/tree/master/0222-count-complete-tree-nodes) |
+| [2236-root-equals-sum-of-children](https://github.com/Yashrai001/Leetcode-Problems/tree/master/2236-root-equals-sum-of-children) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0101-symmetric-tree](https://github.com/Yashrai001/Leetcode-Problems/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Yashrai001/Leetcode-Problems/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0222-count-complete-tree-nodes](https://github.com/Yashrai001/Leetcode-Problems/tree/master/0222-count-complete-tree-nodes) |
+| [2236-root-equals-sum-of-children](https://github.com/Yashrai001/Leetcode-Problems/tree/master/2236-root-equals-sum-of-children) |
 ## Binary Search
 |  |
 | ------- |
